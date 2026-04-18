@@ -1,53 +1,48 @@
+// theme.ts
+
 /**
- * Below are the colors that are used in the app. The colors are defined in the light and dark mode.
- * There are many other ways to style your app. For example, [Nativewind](https://www.nativewind.dev/), [Tamagui](https://tamagui.dev/), [unistyles](https://reactnativeunistyles.vercel.app), etc.
+ * --- Primary Colors ---
+ * Central hub for all application-wide color constants.
  */
 
-import { Platform } from 'react-native';
+// Base Colors
+export const WHITE: string = '#FFFFFF';
+export const BLACK: string = '#000000';
+export const BACKGROUND_LIGHT: string = '#f5f5f5'; // Used for screen background
+export const CARD_INNER_BACKGROUND: string = WHITE; // Used for inner content cards
+export const TEXT_DARK: string = '#333333';
+export const TEXT_MEDIUM: string = '#666666';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+// Primary Brand Color (Slightly darker, modern blue)
+export const BLUE_PRIMARY: string = '#0066CC'; 
 
-export const Colors = {
-  light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
-  },
-  dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
-  },
-};
+// --- Gradient Definitions ---
 
-export const Fonts = Platform.select({
-  ios: {
-    /** iOS `UIFontDescriptorSystemDesignDefault` */
-    sans: 'system-ui',
-    /** iOS `UIFontDescriptorSystemDesignSerif` */
-    serif: 'ui-serif',
-    /** iOS `UIFontDescriptorSystemDesignRounded` */
-    rounded: 'ui-rounded',
-    /** iOS `UIFontDescriptorSystemDesignMonospaced` */
-    mono: 'ui-monospace',
-  },
-  default: {
-    sans: 'normal',
-    serif: 'serif',
-    rounded: 'normal',
-    mono: 'monospace',
-  },
-  web: {
-    sans: "system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif",
-    serif: "Georgia, 'Times New Roman', serif",
-    rounded: "'SF Pro Rounded', 'Hiragino Maru Gothic ProN', Meiryo, 'MS PGothic', sans-serif",
-    mono: "SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New', monospace",
-  },
-});
+/**
+ * Gradient used for primary call-to-action buttons (e.g., "Start Voice Control")
+ */
+export const BUTTON_GRADIENT_INACTIVE: string[] = [
+    '#004C99', // Darker blue start
+    '#00264D', // Even darker blue end
+];
+
+/**
+ * Gradient used for active/listening state (Green)
+ */
+export const BUTTON_GRADIENT_ACTIVE: string[] = [
+    '#4CAF50', 
+    '#388E3C',
+];
+
+/**
+ * Gradient used for decorative borders around cards/list items (More realistic blue-grey tone)
+ */
+export const BORDER_GRADIENT: string[] = [
+    '#4A8BBF', // Deeper light blue start
+    '#2B618E', // Mid-tone blue end
+];
+
+// --- Other Component Colors ---
+
+// Color for the mic circle background
+export const MIC_CIRCLE_BG: string = '#e6f0fa';
