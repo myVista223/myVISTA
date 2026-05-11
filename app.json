@@ -39,7 +39,15 @@
           }
         }
       ],
-      "expo-font"
+      "expo-font",
+      "expo-web-browser",
+      "expo-asset",
+      [
+        "react-native-fast-tflite",
+        {
+          "models": ["assets/models/gesture_model.tflite"]
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true,
